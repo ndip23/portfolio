@@ -66,7 +66,7 @@ Design, build, deploy, and maintain production web, mobile, SaaS, and marketplac
 | **[Bidora AI](https://ai-bid-frontend.vercel.app/)** | React · TypeScript · REST APIs · AI Integration | AI tender discovery SaaS; validation pipeline processed 108 unique tenders across 24 connectors/day (216% of target). |
 | **[SandClip](https://sandclip.com)** | Background Workers · Job Queues · Orchestration | Six-stage asynchronous video-processing pipeline with execution timeouts and job-status tracking. |
 | **[PressFlow / PressMark](https://pressmark.site)** | MongoDB · Express · React · Node.js | Multi-tenant laundry & pressing SaaS with tenant isolation, subscriptions, RBAC, and notifications. |
-| **School & Report Card System** | React · Node.js · RBAC | Production school system serving 200+ students & 25+ teachers with remote marks entry and controlled printing. |
+| **[Schoolux](https://schoolux.vercel.app)** | React · Node.js · RBAC | Production school system serving 200+ students & 25+ teachers with remote marks entry and controlled printing. |
 | **[SentinelGovAI](https://sentinelgove-ai.vercel.app/)** | FastAPI · Next.js | Payroll & workforce anomaly detection platform with analyst dashboards. |
 | **[BIFRC](https://bifrc.org)** | React · Node.js | Financial/business platform supporting 50+ users and $50K+ in transactions. |
 

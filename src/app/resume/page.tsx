@@ -354,8 +354,11 @@ export default function ResumePage() {
               <div className="p-4 bg-gray-50/60 rounded-xl border border-gray-100">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <h4 className="font-bold text-[#0F172A] text-sm sm:text-base">
-                    School &amp; Report Card Management System
+                    Schoolux — School &amp; Report Card Management System
                   </h4>
+                  <a href="https://schoolux.vercel.app" target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-blue-600 flex items-center gap-1 hover:underline">
+                    schoolux.vercel.app <ExternalLink size={12} />
+                  </a>
                 </div>
                 <p className="text-[11px] font-semibold text-blue-600 mt-0.5 mb-1.5">
                   React · Node.js · RBAC
